@@ -2,13 +2,14 @@
 ## Cel:
 Stworzyć węzeł systemu ROS pozwalający sterować żółwiem (turtlesim z beginners tutorial) przy użyciu klawiszy klawiatury innych niż strzałki oraz stworzyć plik launch uruchamiający okno z żółwiem i wyżej wymieniony węzeł.
 ## Stworzone pliki ROS
-* **move.py** - DODAJ OPIS
-* **turtlesim_steer.launch** - DODAJ OPIS
+* **move.py** - Węzęł ROS służący do sterowania żółwiem `turtlesim_node` z pakietu `turtlesim`
+* **turtlesim_steer.launch** - plik roslaunch uruchamiający jednocześnie węzeł `turtlesim_node` jak i `move.py`
 ## Poradnik uruchomienia
 1. Umieścić folder w katalogu catkin z projektami 
 2. Uruchomić w terminalu komendę `. ~/catkin_ws/devel/setup.bash` żeby dodać przestrzeń roboczą do środowiska ROS
-3. Uruchomić w terminalu komendę `catkin_make`
-4. Uruchomić w terminalu komendę `roslaunch turtlesim_steer turtlesim_steer.launch`
-5. Sterowanie odbywa się za pomocą klawiszy WSAD
+3. Uruchomić w terminalu w katalogu `~/catkin_ws/` komendę `catkin_make`
+4. Uruchomić w terminalu komendę `roscore`
+5. Uruchomić w terminalu komendę `roslaunch turtlesim_steer turtlesim_steer.launch`
+6. Sterowanie odbywa się za pomocą klawiszy WSAD
 ## Graf:
 ![alt text](https://github.com/MalinowyKulebiaczek/ANRO/blob/master/rosgraph.svg "graf")
