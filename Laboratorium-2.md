@@ -15,19 +15,18 @@ Tworzymy drugi plik roslauch, który uruchomi joint_state_publisher do poruszani
 Oba pliki roslaunch uruchamiamy w oddzielnych konsolach. Pierwszy uruchamia RVIZ i jest stale uruchomiony, o ile nie zmienia się plik URDF. Drugi uruchamia pozostałe części systemu.
 
 ## Stworzone pliki ROS
-* **move.py** - Węzęł ROS służący do sterowania żółwiem `turtlesim_node` z pakietu `turtlesim`
-* **converter.py** - plik roslaunch uruchamiający jednocześnie węzeł `turtlesim_node` jak i `move.py`
-* **dh_parameters.json** - 
-* **robot.urdf** - 
-* **robot_movable.urdf** - 
-* **urdf_parameters.yaml** - 
+* **converter.py** - plik pythonowy do konwertowania notacji DH do parametrów odpowiednich dla pliku URDF
+* **dh_parameters.json** - plik zawierający opis robota w notacji DH
+* **urdf_parameters.yaml** - plik do którego 'converter.py' zapisuje przekonwertowaną notację DH
+* **robot.urdf** - plik URDF zawierający opis nieruchomego robota
+* **robot_movable.urdf** - plik URDF zawierający opis ruchomego robota
 
 ## Poradnik uruchomienia
 1. Umieścić folder w katalogu catkin z projektami 
 2. Uruchomić w terminalu komendę `. ~/catkin_ws/devel/setup.bash` żeby dodać przestrzeń roboczą do środowiska ROS
 3. Uruchomić w terminalu w katalogu `~/catkin_ws/` komendę `catkin_make`
 4. Uruchomić w terminalu komendę `roscore`
-5. Uruchomić w terminalu komendę `roslaunch launch/display.launch model:=urdf/robot_movable.urdf`
+5. Uruchomić w terminalu komendę `roslaunch launch/display.launch model:=urdf/robot.urdf` do uruchomienia nieruchomego robota lub `roslaunch launch/display.launch model:=urdf/movable_robot.urdf` do uruchomienia ruchomego robota.
 
 ## Graf:
 ![alt text](https://github.com/MalinowyKulebiaczek/ANRO/blob/master/rosgraph2.svg "graf")
