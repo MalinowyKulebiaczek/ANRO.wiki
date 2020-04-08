@@ -29,6 +29,7 @@ Oba pliki roslaunch uruchamiamy w oddzielnych konsolach. Pierwszy uruchamia RVIZ
 5. Uruchomić w terminalu komendę `roslaunch launch/display.launch model:=urdf/robot.urdf` do uruchomienia nieruchomego robota lub `roslaunch launch/display.launch model:=urdf/movable_robot.urdf` do uruchomienia ruchomego robota.
 
 ## Graf:
-![alt text](https://github.com/MalinowyKulebiaczek/ANRO/blob/master/rosgraph2.svg "graf")
+![alt text](https://github.com/MalinowyKulebiaczek/ANRO/blob/master/urdf_steer/rosgraph2.svg "graf")
 
 ## Procedura testowania:
+Program został pomyślnie przetestowany w całej swojej funkcjonalności.
