@@ -1,4 +1,4 @@
-# Labolatorium 1
+# Labolatorium 2
 
 ## Cel:
 Tworzymy własny pakiet jako nowy pakiet w katalogu roboczym wykorzystywanym podczas przechodzenia poprzedniego przewodnika
