@@ -1,18 +1,9 @@
 # Labolatorium 2
 
 ## Cel:
-Tworzymy własny pakiet jako nowy pakiet w katalogu roboczym wykorzystywanym podczas przechodzenia poprzedniego przewodnika
-Tworzymy program (może korzystać z ROS), w którym przeliczymy parametry DH na reprezentacje rotacji adekwatną dla URDF (RPY lub kwaternion)
-pomocna będzie dokumentacja KDL http://wiki.ros.org/kdl
-Tworzymy plik URDF robota o zadanych parametrach w notacji Denavita-Hartenberga
-Całego robota można umieścić na członie (podstawie) unoszącym go ponad poziom ziemi
-Do robota dołączamy narzędzie w postaci członu bez wewnętrznych stopni swobody
-Parametry takie jak długość członów powinny być wczytywane z serwera parametrów
-W pierwszym podejściu traktujemy stawy jako zablokowane
-Tworzymy plik roslaunch i wizualizujemy robota w RVIZ, z użyciem robot_state_publisher.
-Tworzymy drugi plik URDF z ruchomymi stawami
-Tworzymy drugi plik roslauch, który uruchomi joint_state_publisher do poruszania stawami
-Oba pliki roslaunch uruchamiamy w oddzielnych konsolach. Pierwszy uruchamia RVIZ i jest stale uruchomiony, o ile nie zmienia się plik URDF. Drugi uruchamia pozostałe części systemu.
+Stworzenie wizualizacji robota o parametrach DH podanych przez prowadzącego przy pomocy URDF oraz RVIZ. 
+Zadanie wymaga stworzenia dwóch wersji robota: z zablokowanymi oraz ruchomymi stawami.
+
 
 ## Stworzone pliki ROS
 * **converter.py** - plik pythonowy do konwertowania notacji DH do parametrów odpowiednich dla pliku URDF
