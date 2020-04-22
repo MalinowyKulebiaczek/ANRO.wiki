@@ -28,6 +28,10 @@ Domyślnie wizualizowany jest robot o długościach członów równych kolejno 0
 1. Ustawić wartości parametrów w terminalu przy pomocy komendy `rosparam set /dlugosc1 <wartosc>` lub `rosparam set /dlugosc2 <wartosc>` w zależności od tego, którego członu długość chcemy zmienić. Zamiast `<wartosc>`należy wstawić nową wartość członu.
 2. Wywołać komendę `rosrun lab3 converter.py`. Wyświetlone zostaną wówczas komunikaty informujące czy zmiana długości członów została wykonana poprawnie. Jeśli wystąpił błąd, oznacza to, że zmieniony parametr jest niepoprawny - nie jest liczbą dodatnią. Program użyje wtedy domyślnej wartości 1. 
 3. Ponownie uruchomić wizualizację robota zgodnie z powyższym poradnikiem uruchomienia.
+
+## Ograniczenia ruchu stawów
+W pliku restrictions.json znajdują się wartości liczbowe ograniczające ruchy stawów. Jeżeli robot wyjdzie poza te ograniczenia, to w konsoli wyświetli się odpowiedni komunikat, a węzły NONKDL_DKIN i KDL_DKIN będą publikowały pozycję końcówki zgodnie z zadanymi ograniczeniami nie zważając na pozycję robota.
+
 ## Graf:
 ![alt text](https://github.com/MalinowyKulebiaczek/ANRO/blob/master/rosgraph3.svg "graf")
 
