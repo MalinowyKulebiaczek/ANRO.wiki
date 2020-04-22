@@ -25,7 +25,9 @@ Domyślnie wizualizowany jest robot o długościach członów równych 1. Nasze 
 3. Ponownie uruchomić wizualizację robota, tj. wykonać punkt piąty z powyższego poradnika uruchomienia.
 
 ## Graf:
-![alt text](https://github.com/MalinowyKulebiaczek/ANRO/blob/master/urdf_steer/rosgraph2.svg "graf")
+![alt text](https://github.com/MalinowyKulebiaczek/ANRO/blob/master/rosgraph3.svg "graf")
 
 ## Procedura testowania:
-Program został pomyślnie przetestowany: wizualizacja w programie RVIZ jest widoczna w obu przypadkach. Podczas wizualizacji robota ruchomego dostępny jest również panel **joint_state_publisher**, przy pomocy którego możemy zmieniać kąty nachylenia poszczególnych członów. Długości członów zmieniają się odpowiednio przy zmianie wartości parametrów **/dlugosc1** oraz **/dlugosc2**.
+Program został pomyślnie przetestowany. Pozycje końcówki manipulatora są zgodne zarówno dla węzła z użyciem KDL jak i dla węzła bez KDL.
+
+![alt text](https://github.com/MalinowyKulebiaczek/ANRO/blob/master/plo3.png "graf")
