@@ -14,6 +14,7 @@ Rozwinięcie systemu z poprzedniego laboratorium. Stworzenie węzła, który bę
 * **kdl.py** - węzeł z wykorzystaniem KDL
 * **rviz.launch** - plik roslaunch do odpalenia rviz i ustawienia odpowiednich parametrów w serwerze parametrów
 * **nodes.launch** - plik roslaunch do odpalenia węzłów NONKDL_DKIN i KDL_DKIN
+* **restrictions.json** - plik zawierający ograniczenia ruchu dla wszystkich stawów robota
 
 ## Poradnik uruchomienia
 1. Umieścić folder w katalogu catkin z projektami 
