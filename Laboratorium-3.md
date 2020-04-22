@@ -1,4 +1,4 @@
-# Labolatorium 2
+# Labolatorium 3
 
 ## Cel:
 Rozwinięcie systemu z poprzedniego laboratorium. Stworzenie węzła, który będzie rozwiązywał prostą kinematykę manipulatora korzystając z metody analitycznej bez użycia KDL oraz drugiego węzła który będzie korzystał z KDL. Rezultat obu ma być publikowany na temacie.
