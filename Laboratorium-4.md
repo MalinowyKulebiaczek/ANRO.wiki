@@ -33,15 +33,13 @@ Wykonać dwa pierwsze punkty z poradnika powyżej, jeśli program RVIZ oraz plik
 1. Terminal: Uruchomić oint.py za pomocą komendy `rosrun lab4 oint.py`
 2. Terminal: Wywołać komendę `rosservice call /oint -- tx ty tz rx ry rz time`, gdzie zamiast `tx ty tz` należy wpisać końcowe położenie układu, a zamiast `rx ry rz` jego orientację. Argument `time` ma taką samą rolę jak w przypadku _jint_.
 
-
+## Wizualizacja:
+![alt text](https://github.com/MalinowyKulebiaczek/ANRO/blob/master/lab4/img/lab4.png "viz")
+![alt text](https://github.com/MalinowyKulebiaczek/ANRO/blob/master/lab4/img/lab4_2.png "viz2")
 
 ## Graf:
 ![alt text](https://github.com/MalinowyKulebiaczek/ANRO/blob/master/lab4/img/jint_lab4.svg "graf")
+![alt text](https://github.com/MalinowyKulebiaczek/ANRO/blob/master/lab4/img/oint_lab4.svg "graf2")
 
-
-## Procedura testowania:
-Program został pomyślnie przetestowany. Pozycje końcówki manipulatora są zgodne zarówno dla węzła z użyciem KDL jak i dla węzła bez KDL.
-
-![alt text](https://github.com/MalinowyKulebiaczek/ANRO/blob/master/plo3.png "graf")
-Gdyby obraz powyżej nie ładował się poprawnie (w naszym repozytorium ładuje się poprawnie):
-https://github.com/MalinowyKulebiaczek/ANRO/blob/master/plo3.png
+##Przebiegi:
+![alt text](https://github.com/MalinowyKulebiaczek/ANRO/blob/master/lab4/img/oint_plot.png "asdf")
