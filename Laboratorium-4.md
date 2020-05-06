@@ -41,5 +41,5 @@ Wykonać dwa pierwsze punkty z poradnika powyżej, jeśli program RVIZ oraz plik
 ![alt text](https://github.com/MalinowyKulebiaczek/ANRO/blob/master/lab4/img/jint_lab4.svg "graf")
 ![alt text](https://github.com/MalinowyKulebiaczek/ANRO/blob/master/lab4/img/oint_lab4.svg "graf2")
 
-##Przebiegi:
+## Przebiegi:
 ![alt text](https://github.com/MalinowyKulebiaczek/ANRO/blob/master/lab4/img/oint_plot.png "asdf")
