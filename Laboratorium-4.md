@@ -31,7 +31,7 @@ Położenie robota spoza ograniczeń wyszczególnionych w pliku _restrictions.js
 ## Poradnik uruchomienia interpolacji trajektorii układu niezależnego od robota:
 Wykonać dwa pierwsze punkty z poradnika powyżej, jeśli program RVIZ oraz plik nodes.launch z odpowiednimi argumentami nie zostały wcześniej włączone. Następnie należy wykonać poniższe kroki.
 1. Terminal: Uruchomić oint.py za pomocą komendy `rosrun lab4 oint.py`
-2. Terminal: Wywołać komendę `rosservice call /oint -- tx ty tz rx ry rz time`, gdzie zamiast `tx ty tz` należy wpisać końcowe położenie układu, a zamiast `rx ry rz` jego orientację. Argument time ma taką samą rolę jak w przypadku _jint_.
+2. Terminal: Wywołać komendę `rosservice call /oint -- tx ty tz rx ry rz time`, gdzie zamiast `tx ty tz` należy wpisać końcowe położenie układu, a zamiast `rx ry rz` jego orientację. Argument `time` ma taką samą rolę jak w przypadku _jint_.
 
 
 
