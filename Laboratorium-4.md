@@ -36,9 +36,7 @@ Wykonać dwa pierwsze punkty z poradnika powyżej, jeśli program RVIZ oraz plik
 
 
 ## Graf:
-![alt text](https://github.com/MalinowyKulebiaczek/ANRO/blob/master/rosgraph3.svg "graf")
-Gdyby obraz powyżej nie ładował się poprawnie (w naszym repozytorium ładuje się poprawnie):
-https://github.com/MalinowyKulebiaczek/ANRO/blob/master/rosgraph3.svg
+![alt text](https://github.com/MalinowyKulebiaczek/ANRO/blob/master/lab4/img/jint_lab4.svg "graf")
 
 
 ## Procedura testowania:
