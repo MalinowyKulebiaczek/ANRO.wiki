@@ -25,6 +25,7 @@ Rozwinięcie systemu z poprzedniego laboratorium. Stworzenie węzła _jint_ inte
 2. Terminal: Wywołać`roslaunch lab4 nodes.launch model:=robot_movable.urdf`.
 3. Terminal: Uruchomić jint.py za pomocą komendy `rosrun lab4 jint.py`
 4. Terminal: Wywołać komendę `rosservice call /jint -- j1 j2 j3 time type`, gdzie zamiast `j1 j2 j3` należy wpisać końcowe położenie stawów robota, a zamiast `time` czas, w jakim ma zostać wykonany ruch. W miejsce argumentu `type` należy wpisać `linear` lub `spline` w zależności od tego czy chcemy wykonać interpolację liniową czy krzywymi sklejanymi.
+
 Położenie robota spoza ograniczeń wyszczególnionych w pliku _restrictions.json_ oraz ujemny czas ruchu zostaną odrzucone.
 
 ## Poradnik uruchomienia interpolacji trajektorii układu niezależnego od robota:
